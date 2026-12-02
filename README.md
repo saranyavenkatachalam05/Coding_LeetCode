@@ -107,8 +107,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/saranyavenkatachalam05/Coding_LeetCode/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/saranyavenkatachalam05/Coding_LeetCode/tree/master/0225-implement-stack-using-queues) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/saranyavenkatachalam05/Coding_LeetCode/tree/master/0020-valid-parentheses) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/saranyavenkatachalam05/Coding_LeetCode/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/saranyavenkatachalam05/Coding_LeetCode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
